@@ -1,4 +1,4 @@
-# Hi, I'm Ayroque
+# Hi, I'm Quvvit
 
 **Software Engineer · Open Source Contributor · Financial Markets Researcher**
 
