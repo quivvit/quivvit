@@ -1,4 +1,4 @@
-# Hi, I'm Quvvit
+# Hi, I'm Quivvit
 
 **Software Engineer · Open Source Contributor · Financial Markets Researcher**
 
